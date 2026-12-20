@@ -5,7 +5,8 @@
   "type": "module",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test:okf-drift": "node --test scripts/okf-drift-context.test.cjs"
   },
   "dependencies": {
     "@google-cloud/bigquery": "^7.3.0",
